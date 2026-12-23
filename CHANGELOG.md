@@ -15,6 +15,7 @@
 
 ### 新增
 
-- 使用 DSH Plugin Workbench 初始化独立的公开插件仓库。
-- 提供 DSH bundle 清单、中英文界面元数据、原创图标和基础发布校验。
-- 配置 GitHub Actions：标签 `v0.1.0` 自动构建并发布版本归档、README、更新日志和校验文件。
+- 首个公开版本，作为 DSH Plugin Workbench 的端到端发布验收插件。
+- 提供最小无害的 DSH Host bundle：`package.json`、`cordis.patch.yml` 与空载 `index.js`。
+- 添加英文、简体中文界面元数据与原创发布主题图标。
+- 配置 GitHub Actions 自动校验与标签发布；`v0.1.0` 归档安装 ZIP、版本化 README、CHANGELOG、LICENSE、版本说明、发布清单与 SHA-256 校验。
