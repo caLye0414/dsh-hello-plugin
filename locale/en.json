@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH hello plugin",
+    "description": "A minimal, harmless DSH plugin used to verify the public GitHub release workflow."
+  }
+}
